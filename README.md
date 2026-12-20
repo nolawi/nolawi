@@ -9,3 +9,5 @@ I maintain the open-source project [codegrowth](https://github.com/nolawi/codegr
 I also run my own LLM at home. [Follow one word through it](https://nolawi.com/llm-workflow/).
 
 [nolawi.com](https://nolawi.com) · [codegrowth on npm](https://www.npmjs.com/package/codegrowth) · [Medium](https://medium.com/@nolawi) · [CodePen](https://codepen.io/nolawi) · [X](https://x.com/nolawi) · [LinkedIn](https://www.linkedin.com/in/nolawi/)
+
+<sub>Nolawi Petros · [nolawi@nolawi.com](mailto:nolawi@nolawi.com)</sub>
